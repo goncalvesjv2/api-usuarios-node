@@ -33,6 +33,18 @@ PUT `/usuarios/:id`
 ### ❌ Deletar usuário
 DELETE `/usuarios/:id`
 
+## 🌐 Deploy 
+A API está disponível na Render: 
+
+👉 https://api-usuarios-node-g982.onrender.com/usuarios
+
+## 🔄 Integração com Front-End
+Esse Back-End é consumido pelo Front-End do projeto:
+
+🔗 **Repositório Front-End**: [GitHub](https://github.com/goncalvesjv2/usuarios-web)
+
+🌐 **Deploy Front-End**: [Vercel](https://usuarios-web.vercel.app/)
+
 ## ⚙️ Como rodar o projeto
 
 ### 1. Clonar o repositório
@@ -84,7 +96,3 @@ Você pode utilizar:
 
 Este projeto utiliza variáveis de ambiente com **dotenv** para proteger informações sensíveis, como a conexão com o banco de dados.
 O arquivo `.env` não é versionado no GitHub, garantindo maior segurança.
-
-## 🚀 Próximas melhorias
-
-- Integração com Front-End em React
